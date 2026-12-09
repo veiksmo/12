@@ -26,7 +26,9 @@ Vilniaus "Veiksmo" gimnazijos IV klasės informatikos pamokos medžiaga ir uždu
 
 [Elektroninių leidinių maketavimas](https://github.com/veiksmo/12/blob/main/Elektroniniu_leidiniu_rengimas/PRAKTIKA_1_Maketas_Elektronini%C5%B3_leidini%C5%B3_rengimas.pdf)
 
-👉 [Elektroninio leidinio realizavimas](https://github.com/veiksmo/12/blob/main/Elektroniniu_leidiniu_rengimas/PRAKTIKA_2_Realizuokite_leidini_(Elektroniniai_leidiniai).pdf)
+[Elektroninio leidinio realizavimas](https://github.com/veiksmo/12/blob/main/Elektroniniu_leidiniu_rengimas/PRAKTIKA_2_Realizuokite_leidini_(Elektroniniai_leidiniai).pdf)
+
+👉 [Elektroninio leidinio PRISTATYMAS](https://github.com/veiksmo/12/blob/main/Elektroniniu_leidiniu_rengimas/06_Elektroniniu_leidiniu_rengimas_PRISTATYMAS.pdf)
 
 ## 🌐 Interaktyvūs žiniatinklio portalai, skirti savarankiškam mokymuisi 🌐
 [Rikiavimo algoritmai](https://veiksmo.github.io/12/Rikiavimo_algoritmai/rikiavimo_portalas.html)
